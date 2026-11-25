@@ -29,7 +29,7 @@ const SOCIAL_LINKS = [
   {
     id: "instagram",
     label: "Instagram",
-    href: "https://instagram.com/dami_tunz", // TODO: replace with your actual Instagram profile URL
+    href: "https://instagram.com/steph_tunz", // TODO: replace with your actual Instagram profile URL
     icon: "https://cdn.simpleicons.org/instagram/white",
     color: "#E4405F",
   },
