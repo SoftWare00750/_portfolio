@@ -52,12 +52,14 @@ export default function Projects() {
   const gameProjects   = projects.filter((p) => p.type === "game");
 
   const [webVisible,    setWebVisible]    = useState(WEB_INITIAL);
+   const [mobileVisible, setMobileVisible] = useState(MOBILE_PER_PAGE);
   const [gameVisible,   setGameVisible]   = useState(GAME_PER_PAGE);
-  const [mobileVisible, setMobileVisible] = useState(MOBILE_PER_PAGE);
+ 
 
   const webRef    = useRef(null);
+   const mobileRef = useRef(null);
   const gameRef   = useRef(null);
-  const mobileRef = useRef(null);
+ 
 
   // Re-animate whenever visible counts change
   useEffect(() => { animateNewCards(webRef);    }, [webVisible]);
@@ -104,6 +106,33 @@ export default function Projects() {
           {webVisible < webProjects.length && <ShowMoreButton onClick={showMoreWeb} />}
         </div>
 
+        {/* ── MOBILE PROJECTS ── */}
+        <div className="project-category" ref={mobileRef}>
+          <h3 className="category-heading">Mobile Apps</h3>
+          <div className="projects-grid mobile-grid">
+            {visibleMobile.map((p) => (
+              <div key={p.id} className="project-card mobile">
+                <div className="project-media">
+                  <img src={p.image} alt={p.title} />
+                </div>
+                <div className="project-box">
+                  <div className="project-body">
+                    <h3>{p.title}</h3>
+                    <p>{p.desc}</p>
+                    <div className="tech-list">
+                      {p.tech.map((t) => <span key={t} className="tech">{t}</span>)}
+                    </div>
+                    <button className="link-button" onClick={() => window.open(p.link, "_blank", "noopener,noreferrer")}>
+                      View App
+                    </button>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+          {mobileVisible < mobileProjects.length && <ShowMoreButton onClick={showMoreMobile} />}
+        </div>
+
         {/* ── GAME PROJECTS ── */}
         {gameProjects.length > 0 && (
           <div className="project-category" ref={gameRef}>
@@ -133,32 +162,7 @@ export default function Projects() {
           </div>
         )}
 
-        {/* ── MOBILE PROJECTS ── */}
-        <div className="project-category" ref={mobileRef}>
-          <h3 className="category-heading">Mobile Apps</h3>
-          <div className="projects-grid mobile-grid">
-            {visibleMobile.map((p) => (
-              <div key={p.id} className="project-card mobile">
-                <div className="project-media">
-                  <img src={p.image} alt={p.title} />
-                </div>
-                <div className="project-box">
-                  <div className="project-body">
-                    <h3>{p.title}</h3>
-                    <p>{p.desc}</p>
-                    <div className="tech-list">
-                      {p.tech.map((t) => <span key={t} className="tech">{t}</span>)}
-                    </div>
-                    <button className="link-button" onClick={() => window.open(p.link, "_blank", "noopener,noreferrer")}>
-                      View App
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-          {mobileVisible < mobileProjects.length && <ShowMoreButton onClick={showMoreMobile} />}
-        </div>
+        
       </div>
     </section>
   );
