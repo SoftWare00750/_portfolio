@@ -34,6 +34,17 @@ const projects = [
 
   },
 
+    {
+    id: "proj-3a",
+    title: "Result Generation System",
+    desc: "Result Generation System, Create Results ",
+    tech: ["React.js", "Tailwind Css", "Render"],
+    image: "/assets/rgs.png",
+    link: "https://resultgenerationsystem.vercel.app/",
+    type: "web"
+
+  },
+
 
   {
     id: "proj-4",
