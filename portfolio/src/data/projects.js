@@ -59,7 +59,7 @@ const projects = [
    {
     id: "proj-4a",
     title: "Access Bank Clone",
-    desc: "Rent your cars, according to your taste and desire for your needs",
+    desc: "A front-end clone of a banking website.",
     tech: ["Html", "Bootstrap CSS", "Javascript"],
     image: "/assets/accessbank.png",
     link: "https://access-bank-clone.vercel.app/",
@@ -100,7 +100,7 @@ const projects = [
  {
     id: "proj-5b",
     title: "Gym Website, Gymino",
-    desc: "Learn about Gyms and register for a plan for ypur fitness",
+    desc: "Learn about Gyms and register for a plan for your fitness",
     tech: ["React.js", "CSS",],
     image: "/assets/gymino.png",
     link: "https://gym-website-ten-sable.vercel.app/",

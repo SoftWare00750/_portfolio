@@ -5,12 +5,15 @@
     <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0f1724" />
-    <meta name="description" content="Steph's — Frontend Dev Portfolio" />
-    <meta property="og:title" content="Steph's — Portfolio" />
-    <meta property="og:description" content="Showcasing my work in Frontend Development." />
+    <meta name="description" content="Portfolio of Stephen Otunla (Steph) — a web, frontend, mobile and game developer. Browse live projects built with React, Next.js, Angular, Vue, React Native and Unity." />
+    <link rel="canonical" href="https://dami007-dev.vercel.app/" />
+    <meta name="google-adsense-account" content="ca-pub-8308504396408229" />
+    <meta property="og:title" content="Stephen Otunla — Web, Mobile & Game Developer" />
+    <meta property="og:description" content="Live web apps, mobile apps and games by Stephen Otunla, built with React, Next.js, Angular, Vue, React Native and Unity." />
+    <meta property="og:url" content="https://dami007-dev.vercel.app/" />
     <meta property="og:image" content="%PUBLIC_URL%/assets/preview.png" />
     <meta property="og:type" content="website" />
-    <title>Steph's | Portfolio</title>
+    <title>Stephen Otunla (Steph) | Web, Mobile &amp; Game Developer Portfolio</title>
 
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8308504396408229"
@@ -96,17 +99,90 @@
           height: 50px;
         }
       }
+
+      /* Static, crawlable content shown until React mounts (React replaces it) */
+      #static-content {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 48px 20px;
+        color: #cbd5e1;
+        font-family: Inter, system-ui, sans-serif;
+        line-height: 1.6;
+        overflow-y: auto;
+        height: 100%;
+      }
+      #static-content h1 { color: #6ee7b7; font-size: 2rem; margin: 0 0 .25rem; }
+      #static-content h2 { color: #eef2ff; font-size: 1.35rem; margin: 2rem 0 .75rem; }
+      #static-content a { color: #6ee7b7; }
+      #static-content li { margin-bottom: .5rem; }
     </style>
   </head>
 
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- React app mounts here. The markup inside #root is real, crawlable content
+         for search engines / AdSense and is replaced as soon as React renders. -->
+    <div id="root">
+      <main id="static-content">
+        <h1>Stephen Otunla (Steph)</h1>
+        <p>Web, frontend, mobile and game developer.</p>
 
-    <!-- Fallback loading screen (shown before React loads) -->
-    
+        <h2>About</h2>
+        <p>
+          I'm a web, frontend, mobile and game developer experienced in building
+          responsive websites, apps and games. I'm passionate about clean code,
+          performance, and delivering reliable, user-focused solutions.
+        </p>
+        <ul>
+          <li><strong>Web interfaces</strong> with HTML, CSS, Tailwind CSS, JavaScript, React, Next.js, Angular and Vue.</li>
+          <li><strong>Game development</strong> with Unity, Godot, C# and C++, plus browser games in JavaScript.</li>
+          <li><strong>Mobile apps</strong> with React Native for iOS and Android from a single codebase.</li>
+        </ul>
 
-    <!-- React app mounts here -->
-    <div id="root"></div>
+        <h2>Web projects</h2>
+        <ul>
+          <li><a href="https://e-commercesite1.vercel.app/">GETIT</a> — an e-commerce store for browsing and buying items (React.js, CSS, Node.js).</li>
+          <li><a href="https://maglo-three.vercel.app/">Maglo Finance</a> — a finance dashboard to monitor profits and create invoices (Next.js, Tailwind CSS, Django).</li>
+          <li><a href="https://habit-tracker-pwa-psi.vercel.app/">Habit Tracker</a> — a progressive web app for tracking daily habits (React.js, Tailwind CSS, Appwrite).</li>
+          <li><a href="https://resultgenerationsystem.vercel.app/">Result Generation System</a> — a platform for creating and managing student results (React.js, Tailwind CSS).</li>
+          <li><a href="https://renta-car-six.vercel.app/">Rent-A-Car</a> — a car rental application (Angular, Tailwind CSS, .NET).</li>
+          <li><a href="https://access-bank-clone.vercel.app/">Access Bank Clone</a> — a front-end clone of a banking website.</li>
+          <li><a href="https://nrs-tax-system.vercel.app/">NRS Tax System</a> — a tax system application with Bell-LaPadula access control, built as a B.Sc. final-year project.</li>
+          <li><a href="https://taskflow-frontend-dun.vercel.app/">Taskflow</a> — a task manager for daily, weekly, monthly and yearly tasks.</li>
+          <li><a href="https://dishcovery-cmbl.vercel.app/">Dishcovery</a> — a recipe discovery site for finding recipes and tracking favourite meals.</li>
+          <li><a href="https://gym-website-ten-sable.vercel.app/">Gymino</a> — a gym website where visitors can learn about gyms and register for a plan.</li>
+          <li><a href="https://mygarage-ten.vercel.app/">Garage Website</a> — browse cars and read information about them.</li>
+          <li><a href="https://nike-landing-page-psi-gold.vercel.app/">Nike Shoe Store</a> — a shoe store landing page for viewing and purchasing shoes.</li>
+        </ul>
+
+        <h2>Games</h2>
+        <ul>
+          <li><a href="https://stellarstrike.vercel.app/">Stellar Strike</a> — a browser space-shooter game.</li>
+          <li><a href="https://cross-fire-x-o.vercel.app/">X &amp; O Tic-Tac-Toe</a> — a browser tic-tac-toe game.</li>
+          <li><a href="https://drum-kit-luqw.vercel.app/">Drum Kit</a> — an interactive browser drum kit.</li>
+        </ul>
+
+        <h2>Mobile apps (React Native)</h2>
+        <ul>
+          <li>Dishcovery — food discovery app</li>
+          <li>Hapyness — social media app</li>
+          <li>Oripio — food delivery app</li>
+          <li>Novapay — fintech app</li>
+          <li>Skybook — ticketing app</li>
+        </ul>
+
+        <h2>Contact</h2>
+        <p>
+          Email: <a href="mailto:otunes7175@gmail.com">otunes7175@gmail.com</a><br />
+          <a href="https://github.com/SoftWare00750?tab=repositories">GitHub</a> ·
+          <a href="https://linkedin.com/in/stephen-o-2245401b7">LinkedIn</a> ·
+          <a href="https://x.com/Stephtunzzz">X</a> ·
+          <a href="https://instagram.com/steph_tunz">Instagram</a>
+        </p>
+
+        <p><a href="/privacy.html">Privacy Policy</a></p>
+        <noscript><p>Enable JavaScript to see the full interactive portfolio.</p></noscript>
+      </main>
+    </div>
 
     <!-- Remove fallback once React loads -->
     <script>

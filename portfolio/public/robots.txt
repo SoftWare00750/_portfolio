@@ -1,3 +1,8 @@
 # https://www.robotstxt.org/robotstxt.html
 User-agent: *
 Disallow:
+
+User-agent: Mediapartners-Google
+Disallow:
+
+Sitemap: https://dami007-dev.vercel.app/sitemap.xml

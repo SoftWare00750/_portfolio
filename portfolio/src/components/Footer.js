@@ -65,6 +65,21 @@ export default function Footer() {
             </a>
           ))}
         </div>
+
+        <p
+          style={{
+            textAlign: "center",
+            margin: "1.25rem 0 0",
+            fontSize: "0.85rem",
+            fontFamily: "Inter, system-ui, sans-serif",
+          }}
+        >
+          <a href="/privacy.html" style={{ color: "inherit", textDecoration: "underline" }}>
+            Privacy Policy
+          </a>
+          {" · "}
+          <span>© {new Date().getFullYear()} Stephen Otunla</span>
+        </p>
       </div>
     </footer>
   );
