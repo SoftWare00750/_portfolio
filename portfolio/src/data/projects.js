@@ -205,7 +205,7 @@ const projects = [
     desc: "Order for Meals on the app and get them delivered",
     tech: ["React Native", "Expo", "Node.js"],
     image: "/assets/oripio2.png",
-    link: "https://www.dropbox.com/scl/fi/mymrhudqhvcd9ab2r5q0j/Oripio-android.apk?rlkey=zc4ts6mqlcg9nscx7i82i5rei&st=a4mgo80w&dl=0",
+    link: "https://www.dropbox.com/scl/fi/wqdnh8tfuejewg4jyfvse/Oripio.apk?rlkey=5ylybx98bkkuo2a1zu2nafx0z&st=3t2e2m1b&dl=0",
     type: "mobile"
   },
 
