@@ -1018,7 +1018,7 @@ input::placeholder, textarea::placeholder { color: #6ee7b7 !important; opacity: 
 
 /* ===== FOOTER ===== */
 .footer { padding: 0; color: var(--muted); margin-top: -20px; }
-.footer .container { display: flex; justify-content: center; align-items: center; }
+.footer .container { display: flex; flex-direction: column; justify-content: center; align-items: center; }
 
 .socials { display: flex; justify-content: center; align-items: center; gap: 16px; }
 
