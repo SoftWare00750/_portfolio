@@ -215,7 +215,7 @@ const projects = [
     desc: "Fund and carry out transactions",
     tech: ["Flutter", "Node.js"],
     image: "/assets/novapay.png",
-    link: "https://www.dropbox.com/scl/fi/sr4mguln81dog5bwkdio5/novapay.apk?rlkey=xnbb2iokg8zuth4ux3hhw8d6w&st=nb850sjz&dl=0",
+    link: "https://www.dropbox.com/scl/fi/gaw688o0pt69f82y8j5ms/novapay.apk?rlkey=n5whrf2w0fvcswxd4yni44aub&st=t3nhseai&dl=0",
     type: "mobile"
   },
 
