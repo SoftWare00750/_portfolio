@@ -22,6 +22,15 @@ const projects = [
 
   },
 
+   {
+    id: "proj-2a",
+    title: "Zobo.Co",
+    desc: "Order and drink your Zobo cold",
+    tech: ["React.js", "Express.js", "PostgreSQL"],
+    image: "/assets/zobo.png",
+    link: "https://zobo-react.vercel.app/",
+  },
+
 
    {
     id: "proj-3",
