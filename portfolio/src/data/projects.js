@@ -2,11 +2,11 @@
 // Edit these values to show your newest work at the top of the section.
 // For your own screenshot, add it to public/assets and update "image".
 export const latestProject = {
-  title: "Your Latest Project",
-  desc: "A short description of what the project does.",
-  tech: ["React.js", "Node.js", "PostgreSQL"],
-  image: "/assets/latest-project-mockup.svg",
-  link: "https://example.com",
+  title: "Loan Desk",
+  desc: "Apply for a loan, check your loan status and pay your loan.",
+  tech: ["React.js", "SpringBoot", "PostgreSQL"],
+  image: "/assets/loandesk",
+  link: "https://loan-desk-static.vercel.app/",
 };
 
 const projects = [
@@ -127,6 +127,14 @@ const projects = [
     type: "web"
   },
 
+  {
+  id: "proj-5c",
+  title: "Loan Desk",
+  desc: "Apply for a loan, check your loan status and pay your loan.",
+  tech: ["React.js", "SpringBoot", "PostgreSQL"],
+  image: "/assets/loandesk.png",
+  link: "https://loan-desk-static.vercel.app/",
+},
 
   {
     id: "proj-6",
