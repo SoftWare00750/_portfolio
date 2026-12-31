@@ -1,3 +1,14 @@
+// ===== LATEST PROJECT =====
+// Edit these values to show your newest work at the top of the section.
+// For your own screenshot, add it to public/assets and update "image".
+export const latestProject = {
+  title: "Your Latest Project",
+  desc: "A short description of what the project does.",
+  tech: ["React.js", "Node.js", "PostgreSQL"],
+  image: "/assets/latest-project-mockup.svg",
+  link: "https://example.com",
+};
+
 const projects = [
   {
     id: "proj-1",

@@ -1292,3 +1292,13 @@ input::placeholder, textarea::placeholder { color: #6ee7b7 !important; opacity: 
     max-width: none !important;
   }
 }
+
+/* ===== LATEST PROJECT ===== */
+.projects-grid.latest-grid {
+  grid-template-columns: minmax(0, 720px);
+  justify-content: center;
+}
+
+.latest-grid .project-card.web {
+  max-width: 720px;
+}

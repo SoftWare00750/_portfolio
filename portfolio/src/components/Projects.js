@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef } from "react";
-import projects from "../data/projects";
+import projects, { latestProject } from "../data/projects";
 
 const WEB_INITIAL = 4;
 const WEB_PER_PAGE = 2;
@@ -78,6 +78,30 @@ export default function Projects() {
     <section id="projects" className="section">
       <div className="container">
         <h2 id="project-title" className="section-title">Featured Projects</h2>
+
+        {/* ── LATEST PROJECT ── */}
+        <div className="latest-project">
+          <h3 className="category-heading">Latest Project</h3>
+          <div className="projects-grid latest-grid">
+            <div className="project-card web">
+              <div className="project-media">
+                <img src={latestProject.image} alt={latestProject.title} />
+              </div>
+              <div className="project-box">
+                <div className="project-body">
+                  <h3>{latestProject.title}</h3>
+                  <p>{latestProject.desc}</p>
+                  <div className="tech-list">
+                    {latestProject.tech.map((t) => <span key={t} className="tech">{t}</span>)}
+                  </div>
+                  <button className="link-button" onClick={() => window.open(latestProject.link, "_blank", "noopener,noreferrer")}>
+                    View Site
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
 
         {/* ── WEB PROJECTS ── */}
         <div className="project-category" ref={webRef}>
