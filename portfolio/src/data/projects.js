@@ -5,7 +5,7 @@ export const latestProject = {
   title: "Loan Desk",
   desc: "Apply for a loan, check your loan status and pay your loan.",
   tech: ["React.js", "SpringBoot", "PostgreSQL"],
-  image: "/assets/loandesk",
+  image: "/assets/loandesk.png",
   link: "https://loan-desk-static.vercel.app/",
 };
 
